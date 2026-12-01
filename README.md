@@ -28,7 +28,7 @@ All of them are free of ads. The full list, with screenshots: [ekurt.dev/project
 
 ### Writing
 
-On [my blog](https://ekurt.dev/blog): short, hands-on lessons on Git, JavaScript, React and Next.js for people just getting started (44 posts in four series), plus notes like [Building ekurtOS](https://ekurt.dev/blog/building-ekurtos) and [ekurt.dev, Now in Your Terminal](https://ekurt.dev/blog/ekurt-in-your-terminal). RSS: [ekurt.dev/rss.xml](https://ekurt.dev/rss.xml)
+On [my blog](https://ekurt.dev/blog): short, hands-on lessons on Git, JavaScript, React and Next.js for people just getting started, plus notes like [Building ekurtOS](https://ekurt.dev/blog/building-ekurtos) and [ekurt.dev, Now in Your Terminal](https://ekurt.dev/blog/ekurt-in-your-terminal). RSS: [ekurt.dev/rss.xml](https://ekurt.dev/rss.xml)
 
 ### What I work with
 
